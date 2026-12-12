@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida Spooner vehicle build (XML_COMMUNITY.md). Hand-written test sample: every hash is made up. -->
+<Vehicle version="1" name="Test build" author="Tester">
+  <ModelHash>0x1111222233334444</ModelHash>
+  <Type>2</Type>
+  <InitialHandle>1</InitialHandle>
+  <FrozenPos>false</FrozenPos>
+  <IsVisible>true</IsVisible>
+  <IsInvincible>false</IsInvincible>
+  <IsCollisionProof>false</IsCollisionProof>
+  <PlayerInvisible>false</PlayerInvisible>
+  <PlayerAlpha>0</PlayerAlpha>
+  <VehicleProperties neon="1">
+    <Part hash="0x55555555"/>
+    <Part hash="0xFEECF001"/>
+  </VehicleProperties>
+  <SpoonerAttachments>
+    <Attachment>
+      <ModelHash>0x5555666677778888</ModelHash>
+      <Type>3</Type>
+      <HashName>test_cone</HashName>
+      <InitialHandle>2</InitialHandle>
+      <Scale>1.00</Scale>
+      <PositionRotation><X>0</X><Y>0</Y><Z>0</Z><Pitch>0</Pitch><Roll>0</Roll><Yaw>0</Yaw></PositionRotation>
+      <Attachment isAttached="true">
+        <AttachedTo>VEHICLE</AttachedTo>
+        <CollisionWhileAttached>false</CollisionWhileAttached>
+        <X>0.25</X><Y>-2.10</Y><Z>0.85</Z><Pitch>5</Pitch><Roll>0</Roll><Yaw>170</Yaw>
+      </Attachment>
+    </Attachment>
+  </SpoonerAttachments>
+</Vehicle>

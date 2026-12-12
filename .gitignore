@@ -1,0 +1,18 @@
+reference/
+build/
+dist/
+.superpowers/
+# Third-party and build binaries never belong in the repository (game dumps, PS5 modules, our own DLLs).
+*.elf
+*.prx
+*.sprx
+*.bin
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.zip
+xb_natives_argc.txt
+__pycache__/

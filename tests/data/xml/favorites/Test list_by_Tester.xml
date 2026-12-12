@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida model favorites (XML_COMMUNITY.md). Hand-written test sample: every hash is made up. -->
+<Favorites version="1" name="Test list" author="Tester">
+  <Model hash="0x0123456789ABCDEF"/>
+  <Model hash="81985529216486895"/>
+</Favorites>

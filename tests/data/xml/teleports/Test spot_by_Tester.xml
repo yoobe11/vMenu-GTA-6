@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida saved location. Hand-written test sample; layout taken from the v0.6 loader's writer (tx_new). -->
+<Teleports version="2">
+  <Location name="Test spot" author="Tester" x="123.45" y="-678.90" z="12.00" heading="270.0"/>
+</Teleports>

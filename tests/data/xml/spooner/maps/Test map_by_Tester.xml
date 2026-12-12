@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida Spooner map (XML_COMMUNITY.md). Hand-written test sample: every hash and position is made up. -->
+<SpoonerPlacements version="1" name="Test map" author="Tester">
+  <ReferenceCoords><X>100.0000</X><Y>-200.0000</Y><Z>10.0000</Z></ReferenceCoords>
+  <Placement>
+    <ModelHash>0x1111222233334444</ModelHash>
+    <Type>2</Type>
+    <InitialHandle>1</InitialHandle>
+    <FrozenPos>false</FrozenPos>
+    <IsVisible>true</IsVisible>
+    <IsInvincible>false</IsInvincible>
+    <IsCollisionProof>false</IsCollisionProof>
+    <VehicleProperties neon="0"><Part hash="0x55555555"/></VehicleProperties>
+    <PositionRotation><X>105.0</X><Y>-200.0</Y><Z>10.0</Z><Pitch>0</Pitch><Roll>0</Roll><Yaw>90</Yaw></PositionRotation>
+    <Attachment isAttached="false"/>
+  </Placement>
+  <Placement>
+    <ModelHash>0x5555666677778888</ModelHash>
+    <Type>3</Type>
+    <HashName>test_cone</HashName>
+    <InitialHandle>2</InitialHandle>
+    <FrozenPos>true</FrozenPos>
+    <Scale>1.25</Scale>
+    <PositionRotation><X>0</X><Y>0</Y><Z>0</Z><Pitch>0</Pitch><Roll>0</Roll><Yaw>0</Yaw></PositionRotation>
+    <Attachment isAttached="true">
+      <AttachedTo>1</AttachedTo>
+      <CollisionWhileAttached>false</CollisionWhileAttached>
+      <X>0.5</X><Y>1.0</Y><Z>1.1</Z><Pitch>10</Pitch><Roll>0</Roll><Yaw>45</Yaw>
+    </Attachment>
+  </Placement>
+  <Placement>
+    <ModelHash>0x9999AAAABBBBCCCC</ModelHash>
+    <Type>1</Type>
+    <InitialHandle>3</InitialHandle>
+    <PositionRotation><X>98.5</X><Y>-198.0</Y><Z>10.0</Z><Pitch>0</Pitch><Roll>0</Roll><Yaw>180</Yaw></PositionRotation>
+    <Attachment isAttached="false"/>
+  </Placement>
+</SpoonerPlacements>

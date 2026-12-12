@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida garage car (XML_COMMUNITY.md). Hand-written test sample: every hash is made up. -->
+<Vehicle version="1" name="Test car" author="Tester" model="0x1111222233334444" neon="3">
+  <Part hash="0x55555555"/>
+  <Part hash="0x66666666"/>
+  <Part hash="0xFEEC00FA"/>
+  <Part hash="0xFEEC6FFB"/>
+  <Part hash="0xFEEC8050"/>
+  <Part hash="0xFEECF001"/>
+</Vehicle>

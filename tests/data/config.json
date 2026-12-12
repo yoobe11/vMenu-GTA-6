@@ -1,0 +1,11 @@
+{
+  "godMode": true,
+  "healthBodySweat": 30,
+  "infiniteAmmo": false,
+  "loadOnStart": false,
+  "movementRunSpeed": 2,
+  "timeFreezeTime": true,
+  "unknownFutureKey": 7,
+  "vehicleGodMode": true,
+  "viewCameraFOV": 65
+}

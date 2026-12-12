@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Leonida Outfit (XML_COMMUNITY.md). Hand-written test sample: every hash is made up. -->
+<Outfit version="1" name="Test outfit" author="Tester" model="0x0123456789ABCDEF" base="0x00C0FFEE">
+  <Item hash="0x11111111" variant="0x22222222"/>
+  <Item hash="0x33333333"/>
+  <Item hash="0x44444444" variant="0"/>
+</Outfit>
